@@ -1,0 +1,42 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+
+# Chroma vector database persistence
+knowledge_base/
+
+# Data files
+data/*.db
+
+dist/
+build/
+*.egg-info/
+
+# IDE/editor directories
+.vscode/
+.idea/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+.env
+__pycache__/
+*.pyc
+.chroma_data/
+logs/
+

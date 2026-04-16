@@ -1,0 +1,25 @@
+[project]
+name = "ai-customer-router"
+version = "0.1.0"
+description = "Healthcare customer support router with LangGraph and RAG"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "python-dotenv",
+    "pydantic",
+    "langchain>=1.2.0",
+    "langchain-openai>=1.1.0",
+    "langchain-chroma>=1.1.0",
+    "langchain-community>=0.4.0",
+    "langgraph>=1.1.0",
+    "openai>=2.0.0",
+    "chromadb>=1.0.0",
+    "pypdf>=5.0.0",
+    "tqdm",
+    "ipywidgets",
+    "jupyter-ui-poll",
+    "streamlit>=1.24.0,<2.0.0",
+]
+
+[project.scripts]
+ai-customer-router = "src.main:main"
